@@ -3,7 +3,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../db/db'
 
 // Volgorde van onder naar boven. Ingestopte shirts/blouses gaan ónder de broek.
-const ORDER = { schoenen: 0, broek: 2, tshirt: 3, blouse: 4, trui: 5, jas: 6 }
+const ORDER = { schoenen: 0, broek: 2, riem: 2.5, tshirt: 3, blouse: 4, trui: 5, jas: 6 }
 const TUCKED = { tshirt: 1, blouse: 1.5 }
 
 export function layerOrder(item) {

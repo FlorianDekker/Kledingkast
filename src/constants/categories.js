@@ -1,4 +1,4 @@
-// De zes vakjes van het Google Form, in dezelfde volgorde.
+// Eerst de zes vakjes van het Google Form, daarna optionele accessoires.
 // `form` is de kolomkop in "Form responses 1", `data` de waarde in Data!Type.
 export const CATEGORIES = [
   { key: 'broek',    label: 'Broek',           form: 'Broek',           data: 'Broek',    emoji: '👖' },
@@ -7,6 +7,7 @@ export const CATEGORIES = [
   { key: 'blouse',   label: 'Blousje',         form: 'Blousje',         data: 'Blousje',  emoji: '👔' },
   { key: 'schoenen', label: 'Schoenen',        form: 'Schoenen',        data: 'Schoenen', emoji: '👞' },
   { key: 'jas',      label: 'Jas',             form: 'Jas',             data: 'Jas',      emoji: '🧥' },
+  { key: 'riem',     label: 'Riem',            form: 'Riem',            data: 'Riem',     emoji: '➖' },
 ]
 
 export const CATEGORY_BY_KEY = Object.fromEntries(CATEGORIES.map(c => [c.key, c]))

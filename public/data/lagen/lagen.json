@@ -56,81 +56,24 @@
     },
     {
       "naam": "Wit t-shirt uniqlo",
-      "file": "wit-t-shirt-uniqlo-e39fb887.png",
-      "x": 262,
-      "y": 257,
-      "w": 502,
-      "h": 531,
+      "file": "wit-uniqlo-pasvorm-1.png",
+      "x": 276,
+      "y": 261,
+      "w": 472,
+      "h": 514,
       "width": 1024,
       "height": 1536,
-      "mask": {
-        "file": "wit-t-shirt-uniqlo-e39fb887-masker.png",
-        "x": 238,
-        "y": 233,
-        "w": 550,
-        "h": 579
-      },
-      "bronbestand": "eaa912a1-43b0-4cdc-85eb-4ebb7b582e15.png",
-      "opties": {
-        "knipOnder": 788
-      },
-      "vervangt": [
-        {
-          "file": "wit-t-shirt-uniqlo.png",
-          "x": 262,
-          "y": 257,
-          "w": 502,
-          "h": 531
-        },
-        {
-          "file": "wit-t-shirt-uniqlo-377c5c28.png",
-          "x": 262,
-          "y": 257,
-          "w": 502,
-          "h": 531
-        }
-      ]
+      "ingestopt": true
     },
     {
       "naam": "Grijs jas pak Vanda Tailors",
-      "file": "grijs-jas-pak-vanda-tailors-b21176b7.png",
-      "x": 271,
-      "y": 238,
-      "w": 485,
-      "h": 573,
+      "file": "grijs-colbert-studio-1.png",
+      "x": 240,
+      "y": 240,
+      "w": 544,
+      "h": 548,
       "width": 1024,
-      "height": 1536,
-      "mask": {
-        "file": "grijs-jas-pak-vanda-tailors-b21176b7-masker.png",
-        "x": 247,
-        "y": 214,
-        "w": 533,
-        "h": 621
-      },
-      "bronbestand": "2d4ae662-ce35-4151-95ae-907fb8a23c1c.png",
-      "vervangt": [
-        {
-          "file": "grijs-jas-pak-vanda-tailors.png",
-          "x": 267,
-          "y": 234,
-          "w": 491,
-          "h": 577
-        },
-        {
-          "file": "grijs-jas-pak-vanda-tailors-15fd74fa.png",
-          "x": 267,
-          "y": 234,
-          "w": 491,
-          "h": 577
-        },
-        {
-          "file": "grijs-jas-pak-vanda-tailors-946685fe.png",
-          "x": 271,
-          "y": 238,
-          "w": 485,
-          "h": 573
-        }
-      ]
+      "height": 1536
     },
     {
       "naam": "Grijze pantalon pak Vanda Tailors",
@@ -175,47 +118,13 @@
     },
     {
       "naam": "Wit overhemd Vanda Tailors",
-      "file": "wit-overhemd-vanda-tailors-3e577125.png",
-      "x": 276,
-      "y": 236,
-      "w": 477,
-      "h": 568,
+      "file": "wit-overhemd-studio-1.png",
+      "x": 234,
+      "y": 228,
+      "w": 556,
+      "h": 564,
       "width": 1024,
       "height": 1536,
-      "mask": {
-        "file": "wit-overhemd-vanda-tailors-3e577125-masker.png",
-        "x": 252,
-        "y": 212,
-        "w": 525,
-        "h": 616
-      },
-      "bronbestand": "34f21956-0107-4ee6-9280-0b5ab08008b9.png",
-      "opties": {
-        "donkerWegOnder": 645
-      },
-      "vervangt": [
-        {
-          "file": "wit-overhemd-vanda-tailors.png",
-          "x": 269,
-          "y": 235,
-          "w": 485,
-          "h": 581
-        },
-        {
-          "file": "wit-overhemd-vanda-tailors-42bb2255.png",
-          "x": 269,
-          "y": 235,
-          "w": 485,
-          "h": 581
-        },
-        {
-          "file": "wit-overhemd-vanda-tailors-c04b9326.png",
-          "x": 276,
-          "y": 236,
-          "w": 477,
-          "h": 568
-        }
-      ],
       "ingestopt": true
     },
     {
@@ -261,192 +170,94 @@
     },
     {
       "naam": "Blauwe lange mouwen polo",
-      "file": "blauwe-lange-mouwen-polo-666064e6.png",
-      "x": 277,
-      "y": 234,
-      "w": 475,
-      "h": 569,
+      "file": "blauwe-polo-studio-1.png",
+      "x": 226,
+      "y": 233,
+      "w": 572,
+      "h": 565,
       "width": 1024,
-      "height": 1536,
-      "mask": {
-        "file": "blauwe-lange-mouwen-polo-666064e6-masker.png",
-        "x": 253,
-        "y": 210,
-        "w": 523,
-        "h": 617
-      },
-      "bronbestand": "6200a259-e4c3-4df7-aa35-567c02881653.png",
-      "vervangt": [
-        {
-          "file": "blauwe-lange-mouwen-polo-0f983fba.png",
-          "x": 277,
-          "y": 234,
-          "w": 475,
-          "h": 569
-        }
-      ]
+      "height": 1536
     },
     {
       "naam": "Blauwe Ralph Lauren blouse",
-      "file": "blauwe-ralph-lauren-blouse-60fcaa08.png",
-      "x": 287,
-      "y": 206,
-      "w": 457,
-      "h": 591,
+      "file": "gestreept-overhemd-studio-1.png",
+      "x": 216,
+      "y": 225,
+      "w": 592,
+      "h": 572,
       "width": 1024,
-      "height": 1536,
-      "mask": {
-        "file": "blauwe-ralph-lauren-blouse-60fcaa08-masker.png",
-        "x": 263,
-        "y": 182,
-        "w": 505,
-        "h": 639
-      },
-      "bronbestand": "4e9693b3-f6a6-4b34-a0a9-97ddcc01bf0f.png",
-      "vervangt": [
-        {
-          "file": "blauwe-ralph-lauren-blouse-9931a332.png",
-          "x": 287,
-          "y": 206,
-          "w": 457,
-          "h": 591
-        }
-      ]
+      "height": 1536
     },
     {
       "naam": "Spijkerbroek levi's",
-      "file": "spijkerbroek-levi-s-2c18bcb6.png",
-      "x": 349,
-      "y": 608,
-      "w": 325,
-      "h": 841,
+      "file": "levis-pasvorm-1.png",
+      "x": 344,
+      "y": 639,
+      "w": 336,
+      "h": 802,
       "width": 1024,
       "height": 1536,
       "mask": {
-        "file": "spijkerbroek-levi-s-2c18bcb6-masker.png",
-        "x": 325,
-        "y": 584,
-        "w": 373,
-        "h": 889
-      },
-      "bronbestand": "74bbdb3a-7026-4369-addf-7728087e6435.png",
-      "vervangt": [
-        {
-          "file": "spijkerbroek-levi-s-b19b0f39.png",
-          "x": 349,
-          "y": 608,
-          "w": 325,
-          "h": 841
-        }
-      ]
+        "file": "levis-pasvorm-1-masker.png",
+        "x": 308,
+        "y": 639,
+        "w": 408,
+        "h": 802
+      }
     },
     {
       "naam": "Blauw/zwart/wit geblokt jasje",
-      "file": "blauw-zwart-wit-geblokt-jasje-3b372fc4.png",
+      "file": "ruit-pasvorm-1.png",
       "x": 267,
-      "y": 227,
-      "w": 487,
+      "y": 231,
+      "w": 490,
       "h": 582,
       "width": 1024,
       "height": 1536,
       "mask": {
-        "file": "blauw-zwart-wit-geblokt-jasje-3b372fc4-masker.png",
-        "x": 243,
-        "y": 203,
-        "w": 535,
-        "h": 630
-      },
-      "bronbestand": "e25261d3-52d9-4b94-b7aa-95155dda45c3.png",
-      "vervangt": [
-        {
-          "file": "blauw-zwart-wit-geblokt-jasje-2306072e.png",
-          "x": 267,
-          "y": 227,
-          "w": 487,
-          "h": 582
-        }
-      ]
+        "file": "ruit-pasvorm-1-masker.png",
+        "x": 231,
+        "y": 231,
+        "w": 562,
+        "h": 582
+      }
     },
     {
       "naam": "Groene vintage leren jas",
-      "file": "groene-vintage-leren-jas-0a70c90e.png",
-      "x": 267,
-      "y": 225,
-      "w": 496,
-      "h": 587,
+      "file": "vintage-pasvorm-1.png",
+      "x": 255,
+      "y": 226,
+      "w": 514,
+      "h": 571,
       "width": 1024,
       "height": 1536,
       "mask": {
-        "file": "groene-vintage-leren-jas-0a70c90e-masker.png",
-        "x": 243,
-        "y": 201,
-        "w": 544,
-        "h": 635
-      },
-      "bronbestand": "deff3069-7b1e-42d5-a4b0-c5373899181a.png",
-      "vervangt": [
-        {
-          "file": "groene-vintage-leren-jas-b0a520fe.png",
-          "x": 267,
-          "y": 225,
-          "w": 496,
-          "h": 587
-        }
-      ]
+        "file": "vintage-pasvorm-1-masker.png",
+        "x": 219,
+        "y": 226,
+        "w": 586,
+        "h": 571
+      }
     },
     {
       "naam": "Blauwe Uniqlo sweater",
-      "file": "blauwe-uniqlo-sweater-02db8521.png",
-      "x": 272,
-      "y": 247,
-      "w": 483,
-      "h": 555,
+      "file": "blauwe-trui-studio-1.png",
+      "x": 244,
+      "y": 265,
+      "w": 536,
+      "h": 527,
       "width": 1024,
-      "height": 1536,
-      "mask": {
-        "file": "blauwe-uniqlo-sweater-02db8521-masker.png",
-        "x": 248,
-        "y": 223,
-        "w": 531,
-        "h": 603
-      },
-      "bronbestand": "85ff1dca-a6f0-436e-a728-c6cfdbca60e8.png",
-      "vervangt": [
-        {
-          "file": "blauwe-uniqlo-sweater-f33a28e3.png",
-          "x": 272,
-          "y": 247,
-          "w": 483,
-          "h": 555
-        }
-      ]
+      "height": 1536
     },
     {
       "naam": "Blauwe jas pak",
-      "file": "blauwe-jas-pak-10ebf1dc.png",
-      "x": 271,
-      "y": 217,
-      "w": 476,
-      "h": 562,
+      "file": "blauw-colbert-studio-1.png",
+      "x": 236,
+      "y": 240,
+      "w": 552,
+      "h": 548,
       "width": 1024,
-      "height": 1536,
-      "mask": {
-        "file": "blauwe-jas-pak-10ebf1dc-masker.png",
-        "x": 247,
-        "y": 193,
-        "w": 524,
-        "h": 610
-      },
-      "bronbestand": "d713874e-aae4-4a1c-9184-04220fcfafb9.png",
-      "vervangt": [
-        {
-          "file": "blauwe-jas-pak-3a8c8a7a.png",
-          "x": 271,
-          "y": 217,
-          "w": 476,
-          "h": 562
-        }
-      ]
+      "height": 1536
     },
     {
       "naam": "Blauwe pantalon pak",
@@ -505,21 +316,13 @@
     },
     {
       "naam": "Groene blouse",
-      "file": "groene-blouse-ecfa468c.png",
-      "x": 273,
-      "y": 224,
-      "w": 478,
-      "h": 576,
+      "file": "olijfgroen-overhemd-studio-1.png",
+      "x": 228,
+      "y": 227,
+      "w": 568,
+      "h": 570,
       "width": 1024,
-      "height": 1536,
-      "mask": {
-        "file": "groene-blouse-ecfa468c-masker.png",
-        "x": 249,
-        "y": 200,
-        "w": 526,
-        "h": 624
-      },
-      "bronbestand": "e18fe7c8-ed56-4504-9534-2fccc641cf76.png"
+      "height": 1536
     },
     {
       "naam": "Utah t-shirt",
@@ -538,6 +341,16 @@
         "h": 566
       },
       "bronbestand": "56f37d52-a6d6-41e6-935f-efab7a1cc998.png"
+    },
+    {
+      "naam": "Zwarte riem",
+      "file": "zwarte-riem-v1.png",
+      "x": 392,
+      "y": 644,
+      "w": 240,
+      "h": 46,
+      "width": 1024,
+      "height": 1536
     }
   ],
   "ingetrokken": [

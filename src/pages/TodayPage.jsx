@@ -6,7 +6,8 @@ import { OutfitDoll } from '../components/items/OutfitDoll'
 import { GarmentIcon } from '../components/icons/GarmentIcon'
 import { useItemStats, usePhotoUrls } from '../hooks/useData'
 import { useLayers, layerOrder } from '../hooks/useLayers'
-import { saveWear, deleteWear } from '../db/actions'
+import { saveWear, deleteWear, saveItem } from '../db/actions'
+import { applyBundled } from '../db/bundled'
 import { BASE_ID } from '../db/db'
 import { CATEGORIES } from '../constants/categories'
 import { COLOUR_BY_KEY } from '../utils/colors'
@@ -36,6 +37,7 @@ export function TodayPage() {
   const [newFor, setNewFor] = useState(null)
   const [openItem, setOpenItem] = useState(null)
   const [flash, setFlash] = useState(null)
+  const [addingBelt, setAddingBelt] = useState(false)
 
   const byId = useMemo(() => new Map((items ?? []).map(i => [i.id, i])), [items])
   const totals = useMemo(() => new Map((rows ?? []).map(r => [r.item.id, r.count])), [rows])
@@ -92,11 +94,30 @@ export function TodayPage() {
   const toggle = id => {
     setSelected(s => {
       const n = new Set(s)
-      if (n.has(id)) n.delete(id); else n.add(id)
+      if (n.has(id)) n.delete(id)
+      else {
+        if (byId.get(id)?.categorie === 'riem') {
+          for (const other of n) if (byId.get(other)?.categorie === 'riem') n.delete(other)
+        }
+        n.add(id)
+      }
       return n
     })
     // Zelf aangetikt of weggehaald: telt niet meer als geschud
     setGeschud(g => { const n = new Set(g); n.delete(id); return n })
+  }
+
+  async function addBelt() {
+    setAddingBelt(true)
+    try {
+      const belt = await saveItem({ naam: 'Zwarte riem', categorie: 'riem' })
+      setSelected(prev => new Set([...prev].filter(id => byId.get(id)?.categorie !== 'riem').concat(belt.id)))
+      await applyBundled()
+    } catch {
+      say('Riem toevoegen mislukt')
+    } finally {
+      setAddingBelt(false)
+    }
   }
 
   // Whering's "Dress Me": wat je zelf koos blijft staan, de rest wordt geschud
@@ -243,6 +264,11 @@ export function TodayPage() {
       </section>
 
       {/* Tabbladen per soort */}
+      {tab === 'riem' && !items.some(it => it.naam.trim().toLowerCase() === 'zwarte riem') && (
+        <button className="mx-4 mt-2 py-2 btn-accent text-sm" disabled={addingBelt} onClick={addBelt}>
+          Zwarte riem toevoegen en aantrekken
+        </button>
+      )}
       <div className="flex gap-1.5 overflow-x-auto scrollbar-none px-4 pt-3 pb-2 shrink-0">
         {CATEGORIES.map(c => {
           const n = chosen.filter(it => it.categorie === c.key).length

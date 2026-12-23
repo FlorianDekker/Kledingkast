@@ -46,6 +46,8 @@ export default defineConfig({
         ],
       },
       workbox: {
+        // De fotorealistische kledinglagen zijn tot circa 2,4 MiB groot.
+        maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         globPatterns: ['**/*.{js,css,html,ico,png,svg}'],
         navigateFallback: '/Kledingkast/index.html',
       },
